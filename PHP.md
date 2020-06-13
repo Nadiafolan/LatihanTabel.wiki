@@ -11,7 +11,7 @@
 3. Kemudian kedua file tersebut disimpan dengan ekstensi file HTML dan PHP. Pada kali ini menggunakan localhost:8080 untuk 
    pengoperasian file-file tersebut. Pertama pindahkan dua file tadi ke XAMPP yaitu ke htdocs. Setelah itu buat folder 
    dengan nama Praktikum dan simpan dua file tersebut difolder Praktikum itu.
-
+   ![WhatsApp Image 2020-06-12 at 21 52 54](https://user-images.githubusercontent.com/62320002/84558235-813b5580-ad5b-11ea-8e5e-1a2234b0d2f1.jpeg)
 
 4. Selanjutnya masuk ke browser dan pada search ketiklah http://localhost:8080/Praktikum/mhs.html untuk menjalankan 
    program HTML yang sudah dibuat tadi dan jangan lupa Start XAMPP-nya. Tampilannya akan seperti ini.
@@ -39,7 +39,7 @@
 10. Kemudian kedua file tersebut disimpan dengan ekstensi file HTML dan PHP. Pada kali ini menggunakan localhost:8080 
     untuk pengoperasian file-file tersebut. Pertama pindahkan dua file tadi ke XAMPP yaitu ke htdocs. Setelah itu buat 
     folder dengan nama Praktikum dan simpan dua file tersebut difolder Praktikum itu.
-
+    ![WhatsApp Image 2020-06-13 at 10 39 53 (1)](https://user-images.githubusercontent.com/62320002/84559165-ae3f3680-ad62-11ea-8b4d-e6ffe3757945.jpeg)
 
 11. Selanjutnya masuk ke browser dan pada search ketiklah http://localhost:8080/Praktikum/formmhs.html untuk menjalankan 
     program HTML yang sudah dibuat tadi dan jangan lupa Start XAMPP-nya. Tampilannya akan seperti ini:
